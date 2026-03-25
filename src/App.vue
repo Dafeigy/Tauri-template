@@ -1,20 +1,16 @@
 <script setup lang="ts">
-// import { ref } from "vue";
-// import { invoke } from "@tauri-apps/api/core";
-
-// const greetMsg = ref("");
-// const name = ref("");
-
-// async function greet() {
-//   // Learn more about Tauri commands at https://tauri.app/develop/calling-rust/
-//   greetMsg.value = await invoke("greet", { name: name.value });
-// }
+import 'vue-sonner/style.css'
+import { Toaster } from '@/components/ui/sonner'
+import Main from './components/Main.vue';
 
 </script>
 
-<template>
-  <h1 class="text-3xl font-bold underline bg-red-400">
-    Hello world!
-  </h1>
-  <Button>Click me</Button>
+<template class="">
+  <Main class="h-screen w-screen flex flex-col "/>
+  <Toaster />
 </template>
+
+<style>
+
+
+</style>
